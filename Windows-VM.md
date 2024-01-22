@@ -3,3 +3,6 @@
 
 ## **Document Text**
 **DOCUMENT TEXT UNAVAILABLE**
+
+## **NOTES**
+This lab was just preparing a Windows VM, nothing to hard
