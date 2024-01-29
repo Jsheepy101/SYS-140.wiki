@@ -1,3 +1,3 @@
-# ** Downloadable File **
+# Downloadable File
 
-# ** Document Text **
+# Document Text
