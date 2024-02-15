@@ -1,6 +1,5 @@
-# **Downloada
+# **Downloadable File**
 [Reading Journal - Computer Design and Troubleshooting.docx](https://github.com/Jsheepy101/SYS-140/files/14302038/Reading.Journal.-.Computer.Design.and.Troubleshooting.docx)
-ble File**
 # **Document Text**
 1. POST is something that runs when your computer starts up. The POST codes are basically check marks on a list. If something is not working properly, then the POST will see that and either will not start, or display an error message. The POST codes are generally built around components. If a component that needs to be working to start the computer isn't, then it will not boot and give an error.
 1. The BIOS is where most boot options run. If there is a problem with starting up your PC, you can run BIOS to try and fix the problem. There are also other options there, such as changing your default boot disk, safe boot options, and it even shows hardware performance. You may also change your computer's base clock speed in BIOS, depending on what BIOS is used.
