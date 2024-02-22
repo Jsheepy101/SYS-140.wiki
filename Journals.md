@@ -5,5 +5,6 @@
 * [[2/1/2024 Lab Journal - CPU and Motherboard]]
 * [[2/12/2024 Lab Journal - Process Monitor]]
 * [[2/12/2024 Lab - RAID]]
-* [[2/15/2024 Lab Journal - RAID]] **NEW**
-* [[2/15/2024 Reading Journal - Computer Design and Troubleshooting]] **NEW**
+* [[2/15/2024 Lab Journal - RAID]] 
+* [[2/15/2024 Reading Journal - Computer Design and Troubleshooting]] 
+* [[2/22/2024 Lab Journal - Picking Parts]] **new**
