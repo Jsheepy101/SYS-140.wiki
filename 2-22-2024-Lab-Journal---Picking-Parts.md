@@ -1,5 +1,5 @@
 # **Downloadable File**
-
+[Lab Journal - Picking Parts.docx](https://github.com/Jsheepy101/SYS-140/files/14378625/Lab.Journal.-.Picking.Parts.docx)
 # **Document Text**
 
 1. When picking a CPU for a computer, there are 2 main things that you need to consider. First is physical size. You need to make sure that the CPU will connect with your computer. The CPU could be too small, the pins might not fit, etc. If a CPU wont fit, it wont work, don't try to force it in because the CPU might break. Second is the motherboard type. Some CPUS only work with certain motherboards. If you try to use a CPU that isn't compatible with a motherboard, then it wont work or could cause boot problems.
