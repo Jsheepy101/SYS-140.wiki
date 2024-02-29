@@ -10,3 +10,4 @@
 * [[2/22/2024 Lab Journal - Picking Parts]]
 * [[2/29/2024 Lab Journal - Hardware Compatibility]] **new**
 * [[2/29/2024 Lab Journal - System Administration Tools]] **new**
+* [[2/29/2024 Lab Journal - Event Viewer and Task Scheduler]] **new**
