@@ -14,6 +14,6 @@
 * pskill aka Process Kill is essentially a stronger version of task manager. Type pskill (PID) and then the process will immediately stop.
 * the -T option also kills any processes created by that process. So if calculator opens up another tab, that tab will also be killed
 
-** Command: Bginfo**
+**Command: Bginfo**
 *Bginfo aka Background Info shows all of the background info of your computer. This includes things such as IPs and the Default Gateway.
 * The switch /TIMER allows you to extend the automatic 10 second closing window.
