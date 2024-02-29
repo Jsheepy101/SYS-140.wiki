@@ -9,3 +9,4 @@
 * [[2/15/2024 Reading Journal - Computer Design and Troubleshooting]] 
 * [[2/22/2024 Lab Journal - Picking Parts]]
 * [[2/29/2024 Lab Journal - Hardware Compatibility]] **new**
+* [[2/29/2024 Lab Journal - System Administration Tools]] **new**
