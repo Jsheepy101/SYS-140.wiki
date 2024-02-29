@@ -7,4 +7,5 @@
 * [[2/12/2024 Lab - RAID]]
 * [[2/15/2024 Lab Journal - RAID]] 
 * [[2/15/2024 Reading Journal - Computer Design and Troubleshooting]] 
-* [[2/22/2024 Lab Journal - Picking Parts]] **new**
+* [[2/22/2024 Lab Journal - Picking Parts]]
+* [[2/29/2024 Lab Journal - Hardware Compatibility]] **new**
