@@ -1,0 +1,3 @@
+1. Somebody could use Task Scheduler in a bad way by doing things like disabling the automatic security updates or creating tasks that might cause vulnerabilities, like turning off the firewall.
+
+2. Event viewer could be useful for investigating security problems because it can track things that have happened. If somebody tries to launch an application they are not supposed to, it could appear in that apps event tab.
