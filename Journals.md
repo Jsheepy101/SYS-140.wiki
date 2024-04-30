@@ -8,6 +8,9 @@
 * [[2/15/2024 Lab Journal - RAID]] 
 * [[2/15/2024 Reading Journal - Computer Design and Troubleshooting]] 
 * [[2/22/2024 Lab Journal - Picking Parts]]
-* [[2/29/2024 Lab Journal - Hardware Compatibility]] **new**
-* [[2/29/2024 Lab Journal - System Administration Tools]] **new**
-* [[2/29/2024 Lab Journal - Event Viewer and Task Scheduler]] **new**
+* [[2/29/2024 Lab Journal - Hardware Compatibility]] 
+* [[2/29/2024 Lab Journal - System Administration Tools]] 
+* [[2/29/2024 Lab Journal - Event Viewer and Task Scheduler]] 
+* [[3/6/2024 Lab Journal - Networking]] **NEW**
+* [[3/19/2024 Lab Journal - I/O Lab #1]] **NEW**
+* [[ 
