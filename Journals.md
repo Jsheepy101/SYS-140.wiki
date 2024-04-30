@@ -15,3 +15,8 @@
 * [[3/19/2024 Lab Journal - I/O Lab #1]] **NEW**
 * [[3/28/2024 Lab Journal - IO Lab #2]] **NEW**
 * [[3/21/2024 Lab Journal - Networking #2]] **NEW**
+* [[3/28/2024 Lab Journal - Scripting #1]] **NEW**
+* [[4/1/2024 Lab Journal - Scripting #2]] **NEW**
+* [[4/1/2024 Lab Journal - Linux]] **NEW**
+* [[4/4/2024 Lab Journal - File Permissions]] **NEW**
+* [[4/24/2024 Lab Journal - Cracking Passwords]] **NEW**
