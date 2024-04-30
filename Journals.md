@@ -13,4 +13,5 @@
 * [[2/29/2024 Lab Journal - Event Viewer and Task Scheduler]] 
 * [[3/6/2024 Lab Journal - Networking]] **NEW**
 * [[3/19/2024 Lab Journal - I/O Lab #1]] **NEW**
-* [[ 
+* [[3/28/2024 Lab Journal - IO Lab #2]] **NEW**
+* [[3/21/2024 Lab Journal - Networking #2]] **NEW**
